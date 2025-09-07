@@ -1,0 +1,180 @@
+<!DOCTYPE html>  <html lang="en">  
+<head>  
+    <meta charset="UTF-8">  
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+    <title>Elegant Cosmetics - Beauty Essentials</title>  
+    <script src="https://cdn.tailwindcss.com"></script>  
+    <style>  
+        body { font-family: 'Arial', sans-serif; }  
+        .animate-fade-in { animation: fadeIn 1s ease-in; }  
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }  
+        .hero-bg { background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); }  
+        .product-card:hover { transform: translateY(-5px); transition: all 0.3s ease; }  
+    </style>  
+</head>  
+<body class="bg-gray-100 text-gray-800">  
+    <!-- Header -->  
+    <header class="bg-white shadow-md sticky top-0 z-50">  
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">  
+            <div class="text-2xl font-bold text-purple-600">Elegant Cosmetics</div>  
+            <ul class="hidden md:flex space-x-6">  
+                <li><a href="#home" class="hover:text-purple-600 transition">Home</a></li>  
+                <li><a href="#products" class="hover:text-purple-600 transition">Products</a></li>  
+                <li><a href="#about" class="hover:text-purple-600 transition">About</a></li>  
+                <li><a href="#contact" class="hover:text-purple-600 transition">Contact</a></li>  
+            </ul>  
+            <div class="md:hidden">  
+                <button id="mobile-menu-btn" class="text-gray-800 focus:outline-none">  
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">  
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>  
+                    </svg>  
+                </button>  
+            </div>  
+        </nav>  
+        <div id="mobile-menu" class="hidden md:hidden bg-white px-6 py-4">  
+            <ul class="space-y-4">  
+                <li><a href="#home" class="block hover:text-purple-600 transition">Home</a></li>  
+                <li><a href="#products" class="block hover:text-purple-600 transition">Products</a></li>  
+                <li><a href="#about" class="block hover:text-purple-600 transition">About</a></li>  
+                <li><a href="#contact" class="block hover:text-purple-600 transition">Contact</a></li>  
+            </ul>  
+        </div>  
+    </header>  <!-- Hero Section -->  
+<section id="home" class="hero-bg text-white py-20">  
+    <div class="container mx-auto px-6 flex flex-col md:flex-row items-center">  
+        <div class="md:w-1/2 animate-fade-in">  
+            <h1 class="text-4xl md:text-6xl font-bold mb-4">Discover Your Beauty Potential</h1>  
+            <p class="text-lg mb-8">Indulge in premium cosmetics that enhance your natural radiance with cruelty-free formulas.</p>  
+            <a href="#products" class="bg-white text-purple-600 px-6 py-3 rounded-full font-semibold hover:bg-gray-100 transition">Shop Now</a>  
+        </div>  
+        <div class="md:w-1/2 mt-8 md:mt-0">  
+            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/ab6669d8-aa00-4cb5-a0c7-b9c69c446524.png" alt="Elegant woman applying luxurious lipstick with soft focus makeup palette and gold highlighter next to mirror in stylish makeup studio" class="rounded-lg shadow-lg" onerror="this.src='https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/cb2c95f6-8662-480c-a09f-534d5f4bca89.png'" />  
+        </div>  
+    </div>  
+</section>  
+
+<!-- Products Section -->  
+<section id="products" class="py-20 bg-white">  
+    <div class="container mx-auto px-6">  
+        <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">Our Featured Products</h2>  
+        <div class="flex overflow-x-auto space-x-6 pb-4" id="product-carousel">  
+            <div class="product-card bg-gray-50 rounded-lg shadow-md p-6 min-w-[300px]">  
+                <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/5e349747-b01b-4cec-a61e-0d121cf6eff5.png" alt="Velvet matte lipstick in deep red shade displayed on sleek white pedestal with subtle lighting and scattered rose petals" class="w-full h-48 object-cover rounded mb-4" onerror="this.src='https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/94442d38-304e-43e7-8321-9efdd3f848d7.png?text=Image+Not+Found'" />  
+                <h3 class="text-xl font-semibold mb-2">Matte Velvet Lipstick</h3>  
+                <p class="text-gray-600 mb-4">Long-lasting, non-drying formula in various shades.</p>  
+                <span class="text-purple-600 font-bold">$24.99</span>  
+            </div>  
+            <div class="product-card bg-gray-50 rounded-lg shadow-md p-6 min-w-[300px]">  
+                <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/1a1493b4-6123-4b85-b00a-b6e5bed75e99.png" alt="Eyeshadow palette with twelve vibrant colors arranged in gradient from nude to bold including shimmers and mattes on hazy backdrop" class="w-full h-48 object-cover rounded mb-4" onerror="this.src='https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/c52c2425-ebbc-4429-bcc4-9003889a00a2.png?text=Image+Not+Found'" />  
+                <h3 class="text-xl font-semibold mb-2">Eyeshadow Palette</h3>  
+                <p class="text-gray-600 mb-4">Highly pigmented colors for everyday and special occasions.</p>  
+                <span class="text-purple-600 font-bold">$39.99</span>  
+            </div>  
+            <div class="product-card bg-gray-50 rounded-lg shadow-md p-6 min-w-[300px]">  
+                <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/96a76f9a-d681-4916-ae7e-4f138e72c308.png" alt="Foundation tube in medium skin tone with silk finish label showing precision applicator and luminous skin glow effect" class="w-full h-48 object-cover rounded mb-4" onerror="this.src='https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/ef53d8f6-086e-457f-900f-1be938e7fcec.png'" />  
+                <h3 class="text-xl font-semibold mb-2">Silk Foundation</h3>  
+                <p class="text-gray-600 mb-4">Weightless, buildable coverage for natural perfection.</p>  
+                <span class="text-purple-600 font-bold">$32.99</span>  
+            </div>  
+            <div class="product-card bg-gray-50 rounded-lg shadow-md p-6 min-w-[300px]">  
+                <img src="https://placehold.co/300x200" alt="Set of highlighter and contour palettes with golden glow powders in champagne and bronze shades with soft blush in the background" class="w-full h-48 object-cover rounded mb-4" onerror="this.src='https://placehold.co/300x200?text=Image+Not+Found'" />  
+                <h3 class="text-xl font-semibold mb-2">Glow Contouring Kit</h3>  
+                <p class="text-gray-600 mb-4">Sculpt and highlight for that flawless complexion.</p>  
+                <span class="text-purple-600 font-bold">$49.99</span>  
+            </div>  
+        </div>  
+    </div>  
+</section>  
+
+<!-- About Section -->  
+<section id="about" class="py-20 bg-gray-100">  
+    <div class="container mx-auto px-6 flex flex-col md:flex-row items-center">  
+        <div class="md:w-1/2 mb-8 md:mb-0">  
+            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/827ccfe0-5fd5-4753-9151-029873e01633.png" alt="Team of diverse beauty professionals smiling in modern cosmetic lab with shelves of products and testing equipment in bright white space" class="w-full rounded-lg shadow-lg" onerror="this.src='https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/2ab2e181-1c9d-4c06-95e7-4d085c35f6be.png'" />  
+        </div>  
+        <div class="md:w-1/2 md:pl-12">  
+            <h2 class="text-3xl font-bold mb-4">About Elegant Cosmetics</h2>  
+            <p class="text-gray-700 mb-4">  
+                At Elegant Cosmetics, we believe beauty should be accessible, luxurious, and kind to your skin and the planet.  
+                Our products are cruelty-free, vegan, and formulated with the finest natural ingredients.  
+            </p>  
+            <p class="text-gray-700">  
+                Founded in 2015, we've been revolutionizing the beauty industry by blending innovation with sustainability,  
+                ensuring every product leaves you feeling confident and radiant.  
+            </p>  
+        </div>  
+    </div>  
+</section>  
+
+<!-- Contact Section -->  
+<section id="contact" class="py-20 bg-white">  
+    <div class="container mx-auto px-6 text-center">  
+        <h2 class="text-3xl font-bold mb-8">Get in Touch</h2>  
+        <form id="contact-form" class="max-w-md mx-auto">  
+            <input type="text" id="name" placeholder="Your Name" class="w-full p-3 mb-4 border border-gray-300 rounded" required>  
+            <input type="email" id="email" placeholder="Your Email" class="w-full p-3 mb-4 border border-gray-300 rounded" required>  
+            <textarea id="message" placeholder="Your Message" class="w-full p-3 mb-4 border border-gray-300 rounded h-32" required></textarea>  
+            <button type="submit" class="bg-purple-600 text-white px-6 py-3 rounded-full hover:bg-purple-700 transition">Send Message</button>  
+        </form>  
+        <div id="form-message" class="mt-4 text-purple-600"></div>  
+    </div>  
+</section>  
+
+<!-- Footer -->  
+<footer class="bg-gray-800 text-white py-8">  
+    <div class="container mx-auto px-6 text-center">  
+        <p>© 2023 Elegant Cosmetics. All rights reserved.</p>  
+        <div class="mt-4">  
+            <a href="#" class="text-gray-400 hover:text-white mx-2">Privacy Policy</a>  
+            <a href="#" class="text-gray-400 hover:text-white mx-2">Terms of Service</a>  
+        </div>  
+    </div>  
+</footer>  
+
+<script>  
+    // Mobile menu toggle  
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');  
+    const mobileMenu = document.getElementById('mobile-menu');  
+
+    mobileMenuBtn.addEventListener('click', () => {  
+        mobileMenu.classList.toggle('hidden');  
+    });  
+
+    // Contact form handling  
+    const contactForm = document.getElementById('contact-form');  
+    const formMessage = document.getElementById('form-message');  
+
+    contactForm.addEventListener('submit', (e) => {  
+        e.preventDefault();  
+        const name = document.getElementById('name').value;  
+        const email = document.getElementById('email').value;  
+        const message = document.getElementById('message').value;  
+
+        if (name && email && message) {  
+            formMessage.textContent = 'Thank you for contacting us! We\'ll get back to you soon.';  
+            contactForm.reset();  
+        } else {  
+            formMessage.textContent = 'Please fill in all fields.';  
+            formMessage.classList.add('text-red-600');  
+        }  
+    });  
+
+    // Product carousel scrolling  
+    const productCarousel = document.getElementById('product-carousel');  
+    let scrollAmount = 0;  
+
+    function autoScroll() {  
+        scrollAmount += 1;  
+        productCarousel.scrollLeft = scrollAmount;  
+        if (scrollAmount >= productCarousel.scrollWidth - productCarousel.clientWidth) {  
+            scrollAmount = 0;  
+        }  
+    }  
+
+    setInterval(autoScroll, 50);  
+</script>
+
+</body>  
+</html>  
+</content>  
+</create_file>  
